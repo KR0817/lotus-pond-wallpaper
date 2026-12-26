@@ -54,6 +54,6 @@ The tests exercise turning, boundaries, feeding, swimming states, depth, growth 
 
 ## Credits and license
 
-Based on [Interactive Koi Pond](https://github.com/rzrabbi/interactive-koi-pond) by **Rezaye Rabbi (RzX)**, licensed under MIT. The original copyright notice is preserved in [LICENSE](LICENSE). This derivative adds lotus scenery, revised fish rendering, swimming behavior and depth effects. See [NOTICE.md](NOTICE.md).
+Based on [Interactive Koi Pond](https://github.com/rzrabbi/interactive-koi-pond) by **Rezaye Rabbi (RzX)**, licensed under MIT. The [upstream MIT license and copyright notice](LICENSES/Interactive-Koi-Pond-MIT.txt) remain in effect. This derivative adds lotus scenery, revised fish rendering, swimming behavior and depth effects. See [NOTICE.md](NOTICE.md).
 
-The wallpaper source and the included project-created preview media are released under the **MIT License**. Lively, browsers and system fonts remain under their own licenses. No reference-video artwork, third-party music, Nagomi source/assets or courtyard/game assets are included.
+KR0817's modifications and project-created preview media in this revision use the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Lively, browsers and system fonts remain under their own licenses. No reference-video artwork, third-party music, Nagomi source/assets or courtyard/game assets are included.

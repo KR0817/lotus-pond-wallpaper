@@ -5,7 +5,7 @@
   "Preview": null,
   "Desc": "A quiet lotus pond with koi that grow when fed. Individual growth is saved locally. Offline Canvas 2D.",
   "Author": "KR0817; based on Interactive Koi Pond by Rezaye Rabbi (RzX)",
-  "License": "MIT",
+  "License": "MITNC-1.0 (modifications), MIT (upstream)",
   "Contact": "https://github.com/KR0817/lotus-pond-wallpaper",
   "Type": 1,
   "FileName": "index.html",
